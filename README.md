@@ -2,7 +2,7 @@
 
 O projeto está disponível em: [Capacidade de monetização de dados](./Data_Monetization_Capability_Systematic_Literature.docx)
 
-O projeto está disponível em: [Data monetization capability:](./Data_Monetization_Capability_Systematic_Literature.pdf)
+O projeto está disponível em: [Data monetization capability](./Data_Monetization_Capability_Systematic_Literature.pdf)
 
 # Resumo
 
