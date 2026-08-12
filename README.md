@@ -2,6 +2,8 @@
 
 O projeto está disponível em: [Capacidade de monetização de dados](./Data_Monetization_Capability_Systematic_Literature.docx)
 
+O projeto está disponível em: [Data monetization capability:](./Data_Monetization_Capability_Systematic_Literature.pdf)
+
 # Resumo
 
 A monetização de dados vem adquirindo importância no campo de Sistemas de Informação devido ao crescimento do Big Data, da computação em nuvem, da Inteligência Artificial e das tecnologias de análise de dados. O estudo parte da constatação de que possuir grandes volumes de dados não garante, por si só, a geração de valor econômico ou organizacional. A monetização pode ocorrer de maneira direta, por meio da comercialização de dados e produtos de informação, ou indiretamente, quando os dados são utilizados para melhorar processos, produtos, serviços, decisões e resultados empresariais. Dessa forma, os dados passam a ser compreendidos como ativos estratégicos capazes de contribuir para receitas, redução de custos, inovação e vantagem competitiva.
